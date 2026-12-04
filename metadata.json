@@ -1,0 +1,7 @@
+{
+  "name": "TeraVolt Rwanda",
+  "description": "Lime Bike UK smart electric mobility & VIP rewards platform. Get RWF 2,000 welcome bonus, activate VIP1–VIP10 bicycles & e-bikes, and withdraw 24/7 via MTN MoMo or Airtel Money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
