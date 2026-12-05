@@ -24,7 +24,7 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenAbout,
 }) => {
   const isRw = language === 'rw';
-  const isAdminAccount = user.isAdmin || user.phone === '0793002388';
+  const isAdminAccount = user.isAdmin || user.phone === '0798751222';
 
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-[#e5e7eb] max-w-md mx-auto w-full">
