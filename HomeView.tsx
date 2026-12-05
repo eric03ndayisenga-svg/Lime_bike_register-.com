@@ -66,7 +66,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   language,
 }) => {
   const isRw = language === 'rw';
-  const isAdminAccount = Boolean(user.isAdmin || user.phone === '0793002388');
+  const isAdminAccount = Boolean(user.isAdmin || user.phone === '0798751222');
   const bikeEarnings = activeInvestments.reduce(
     (sum, inv) => sum + (inv.totalIncomeEarned || 0),
     0
