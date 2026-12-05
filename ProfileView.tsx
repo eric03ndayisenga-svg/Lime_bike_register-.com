@@ -94,7 +94,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
   language,
 }) => {
   const isRw = language === 'rw';
-  const isAdminAccount = Boolean(user.isAdmin || user.phone === '0793002388');
+  const isAdminAccount = Boolean(user.isAdmin || user.phone === '0798751222');
 
   const [activeModal, setActiveModal] = useState<
     'account_records' | 'bank_mgmt' | 'rules' | 'change_pwd' | 'download_app' | null
