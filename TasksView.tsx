@@ -160,7 +160,7 @@ export const TasksView: React.FC<TasksViewProps> = ({
     <div className="min-h-screen bg-white pb-28 max-w-md mx-auto animate-in fade-in duration-150">
       <MemberTopBar
         language={language}
-        isAdmin={Boolean(user.isAdmin || user.phone === '0793002388')}
+        isAdmin={Boolean(user.isAdmin || user.phone === '0798751222')}
         onCardAction={onOpenDeposit}
         onNavigate={onNavigate}
         onOpenDeposit={onOpenDeposit}
