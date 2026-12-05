@@ -47,7 +47,7 @@ export function getSavedAccounts(): SavedAccountRecord[] {
           Boolean(item) &&
           typeof item.phone === 'string' &&
           typeof item.password === 'string' &&
-          item.phone !== '0793002388'
+          item.phone !== '07951222'
       )
       .sort((a, b) => (b.lastUsedAt || 0) - (a.lastUsedAt || 0));
   } catch {
@@ -63,7 +63,7 @@ export function saveAccountCredential(params: {
   const cleanPhone = normalizeRwandaPhone(params.phone);
   const cleanPassword = params.password.trim();
   // Never store admin credentials in quick-login browser list
-  if (!cleanPhone || !cleanPassword || cleanPhone === '0793002388') {
+  if (!cleanPhone || !cleanPassword || cleanPhone === '0798751222') {
     return getSavedAccounts();
   }
 
@@ -92,8 +92,8 @@ export function saveAccountCredential(params: {
 }
 
 export function updateSavedAccountSnapshot(user: UserAccount): void {
-  if (!user || user.isAdmin || user.phone === '0793002388') return;
-  const cleanPhone = normalizeRwandaPhone(user.phone);
+  if (!user || user.isAdmin || user.phone === '0798751222') return;
+  const cleanPhone = normalizeRwandaPhone(user.phone)
   const existing = getSavedAccounts();
   const idx = existing.findIndex((a) => a.phone === cleanPhone);
   if (idx === -1) return;
