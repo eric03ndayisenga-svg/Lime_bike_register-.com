@@ -105,7 +105,7 @@ export const ProductsView: React.FC<ProductsViewProps> = ({
     <div className="min-h-screen bg-white pb-28 max-w-md mx-auto">
       <MemberTopBar
         language={language}
-        isAdmin={Boolean(user.isAdmin || user.phone === '0793002388')}
+        isAdmin={Boolean(user.isAdmin || user.phone === '0798751222')}
         onCardAction={onOpenDeposit}
         onNavigate={onNavigate}
         onOpenDeposit={onOpenDeposit}
